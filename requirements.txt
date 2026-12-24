@@ -1,1 +1,9 @@
-lightkurve astropy numpy scipy pandas matplotlib
+astropy
+astrocut
+matplotlib
+numpy
+pandas
+photutils
+pyarrow
+pytest
+scipy
